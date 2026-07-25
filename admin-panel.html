@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NexaZent Admin Panel</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f7fc;
+}
+
+
+/* Sidebar */
+
+.sidebar{
+position:fixed;
+height:100vh;
+width:240px;
+background:#07182f;
+color:white;
+padding:30px;
+}
+
+.logo{
+font-size:25px;
+font-weight:bold;
+margin-bottom:40px;
+}
+
+.sidebar a{
+display:block;
+color:white;
+text-decoration:none;
+padding:15px 0;
+}
+
+
+
+/* Main */
+
+.main{
+margin-left:240px;
+padding:30px;
+}
+
+
+.cards{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+
+.card{
+background:white;
+padding:25px;
+width:230px;
+border-radius:15px;
+box-shadow:0 5px 15px #ddd;
+}
+
+
+.card h2{
+color:#0066ff;
+}
+
+
+
+/* Tables */
+
+.box{
+background:white;
+margin-top:30px;
+padding:25px;
+border-radius:15px;
+}
+
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+
+td,th{
+padding:15px;
+border-bottom:1px solid #ddd;
+text-align:left;
+}
+
+
+.active{
+color:green;
+font-weight:bold;
+}
+
+
+
+@media(max-width:700px){
+
+.sidebar{
+position:relative;
+width:100%;
+height:auto;
+}
+
+.main{
+margin-left:0;
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="sidebar">
+
+<div class="logo">
+NexaZent
+</div>
+
+
+<a href="#">
+Dashboard
+</a>
+
+<a href="#">
+Clients
+</a>
+
+<a href="#">
+Agents
+</a>
+
+<a href="#">
+Reports
+</a>
+
+<a href="index.html">
+Logout
+</a>
+
+
+</div>
+
+
+
+<div class="main">
+
+
+<h1>
+Admin Dashboard
+</h1>
+
+
+<div class="cards">
+
+
+<div class="card">
+<h2>5</h2>
+<p>Total Clients</p>
+</div>
+
+
+<div class="card">
+<h2>20</h2>
+<p>Total Agents</p>
+</div>
+
+
+<div class="card">
+<h2>500+</h2>
+<p>Tickets</p>
+</div>
+
+
+<div class="card">
+<h2>98%</h2>
+<p>Quality Score</p>
+</div>
+
+
+</div>
+
+
+
+
+<div class="box">
+
+<h2>
+Client List
+</h2>
+
+<table>
+
+<tr>
+<th>Company</th>
+<th>Plan</th>
+<th>Status</th>
+</tr>
+
+
+<tr>
+<td>ABC Store</td>
+<td>Starter</td>
+<td class="active">Active</td>
+</tr>
+
+
+<tr>
+<td>XYZ Business</td>
+<td>Premium</td>
+<td class="active">Active</td>
+</tr>
+
+
+</table>
+
+</div>
+
+
+
+
+<div class="box">
+
+<h2>
+Agent Management
+</h2>
+
+<p>
+✔ Add New Agent</p>
+
+<p>
+✔ Assign Client</p>
+
+<p>
+✔ Check Performance</p>
+
+
+</div>
+
+
+
+</div>
+
+
+</body>
+
+</html>

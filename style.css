@@ -1,0 +1,369 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f8ff;
+    color:#222;
+}
+
+
+/* Header */
+
+header{
+    background:#07182f;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+}
+
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+
+/* Hero */
+
+.hero{
+    background:linear-gradient(135deg,#07182f,#0066ff);
+    color:white;
+    text-align:center;
+    padding:100px 20px;
+}
+
+
+.hero h1{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+
+.hero p{
+    font-size:20px;
+    max-width:700px;
+    margin:auto;
+    line-height:1.6;
+}
+
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 35px;
+    background:white;
+    color:#0066ff;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+
+
+/* Sections */
+
+section{
+    padding:60px 8%;
+}
+
+
+h2{
+    text-align:center;
+    font-size:35px;
+    margin-bottom:30px;
+}
+
+
+/* Services */
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+
+.card{
+    background:white;
+    width:280px;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px #ddd;
+}
+
+
+.card h3{
+    color:#0066ff;
+    margin-bottom:15px;
+}
+
+
+
+/* About */
+
+#about{
+    text-align:center;
+}
+
+
+#about p{
+    max-width:800px;
+    margin:auto;
+    line-height:1.8;
+}
+
+
+
+/* Contact */
+
+#contact{
+    text-align:center;
+}
+
+
+#contact p{
+    margin:15px;
+    font-size:18px;
+}
+
+
+
+/* Footer */
+
+footer{
+    background:#07182f;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+
+
+/* Mobile */
+
+@media(max-width:700px){
+
+header{
+    flex-direction:column;
+}
+
+nav{
+    margin-top:15px;
+}
+
+.hero h1{
+    font-size:32px;
+}
+
+
+.login-btn{
+    margin-left:15px;
+    background:#07182f;
+    color:white;
+}
+.hero h2{
+    margin-bottom:20px;
+    font-size:28px;
+}
+
+
+.hero .btn{
+    margin:15px;
+}
+
+
+.logo{
+    letter-spacing:1px;
+}
+form{
+    max-width:600px;
+    margin:auto;
+}
+
+
+form input,
+form textarea{
+
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border-radius:10px;
+    border:1px solid #ccc;
+
+}
+
+
+form textarea{
+    height:120px;
+}
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+.logo span{
+    color:#00aaff;
+}
+
+.logo small{
+    display:block;
+    font-size:12px;
+    letter-spacing:3px;
+    color:white;
+}
+.pricing{
+    background:#07182f;
+    color:white;
+    text-align:center;
+}
+
+
+.pricing .card{
+    background:white;
+    color:#222;
+    text-align:center;
+}
+
+
+.pricing .card h1{
+    color:#0066ff;
+    margin:15px 0;
+}
+
+
+.pricing .card p{
+    line-height:2;
+}
+#team{
+    text-align:center;
+}
+
+
+#team .card{
+    text-align:center;
+}
+#testimonials{
+    background:#f4f7fc;
+    text-align:center;
+}
+
+
+#testimonials .card{
+    text-align:center;
+}
+#faq{
+    text-align:center;
+}
+
+
+footer{
+    background:#07182f;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+
+footer p{
+    margin:10px;
+}
+@media(max-width:700px){
+
+header{
+    flex-direction:column;
+    text-align:center;
+}
+
+
+nav{
+    margin-top:15px;
+}
+
+
+nav a{
+    display:block;
+    margin:10px;
+}
+
+
+.hero h1{
+    font-size:32px;
+}
+
+
+.hero p{
+    font-size:16px;
+}
+
+
+.cards{
+    flex-direction:column;
+    align-items:center;
+}
+
+
+.card{
+    width:90%;
+}
+
+
+section{
+    padding:40px 5%;
+}
+
+
+.btn{
+    display:block;
+    margin:15px auto;
+    width:80%;
+}
+
+
+.sidebar{
+    position:relative;
+    width:100%;
+    height:auto;
+}
+
+
+.main{
+    margin-left:0;
+}
+
+}
+.whatsapp{
+
+position:fixed;
+right:20px;
+bottom:20px;
+background:#25D366;
+color:white;
+padding:15px 25px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 5px 15px #aaa;
+
+}
+
+
+.whatsapp:hover{
+
+transform:scale(1.05);
+
+}
